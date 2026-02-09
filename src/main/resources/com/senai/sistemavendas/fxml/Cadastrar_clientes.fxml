@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.senai.sistemavendas.controller.ClienteController"
+            prefWidth="600" prefHeight="400">
+
+    <children>
+        <Label text="Tela de Clientes" layoutX="20" layoutY="30" style="-fx-font-size: 20px;" />
+    </children>
+
+</AnchorPane>
