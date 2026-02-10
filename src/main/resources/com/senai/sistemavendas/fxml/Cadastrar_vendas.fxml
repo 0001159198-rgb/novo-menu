@@ -1,12 +1,76 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
 <?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
 
-<AnchorPane prefHeight="400" prefWidth="600" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.senai.sistemavendas.controller.ClienteController">
-
-    <children>
-        <Label layoutX="20" layoutY="30" style="-fx-font-size: 20px;" text="oi" />
-    </children>
+<AnchorPane prefHeight="400" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.senai.sistemavendas.controller.ClienteController">
+   <children>
+      <Pane layoutX="5.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="800.0">
+         <children>
+            <GridPane layoutX="14.0" layoutY="105.0" prefHeight="181.0" prefWidth="326.0">
+               <columnConstraints>
+                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+               </columnConstraints>
+               <rowConstraints>
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+               </rowConstraints>
+               <children>
+                  <Label text="Cliente:" />
+                  <ComboBox id="cCliente" prefWidth="150.0" GridPane.columnIndex="1" />
+                  <Label text="Produto:" GridPane.rowIndex="2" />
+                  <ComboBox id="cProduto" prefWidth="150.0" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+                  <Spinner id="intQuantidade" prefHeight="54.0" prefWidth="128.0" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+                  <Label text="Quantidade:" GridPane.rowIndex="4" />
+                  <Label text="Valor unitário" GridPane.rowIndex="6" />
+                  <Label text="Valor total" GridPane.rowIndex="8" />
+                  <TextField id="rValoru" GridPane.columnIndex="1" GridPane.rowIndex="6" />
+                  <TextField id="rValort" prefHeight="44.0" prefWidth="144.0" GridPane.columnIndex="1" GridPane.rowIndex="8" />
+               </children>
+            </GridPane>
+            <TableView layoutX="-5.0" layoutY="333.0" prefHeight="268.0" prefWidth="805.0">
+               <columns>
+                  <TableColumn id="fkidCliente" prefWidth="178.0" text="Cliente" />
+                  <TableColumn id="fkidProduto" prefWidth="155.0" text="Produto" />
+                  <TableColumn id="fkidQuantidade" prefWidth="120.0" text="Quantidade" />
+                  <TableColumn id="fkidValoru" prefWidth="141.0" text="Valor unitátio" />
+                  <TableColumn id="fkidValort" prefWidth="210.0" text="Valor total" />
+               </columns>
+            </TableView>
+            <Button id="btnAdicionar" layoutX="177.0" layoutY="304.0" mnemonicParsing="false" text="Adicionar" />
+            <Button id="btnFinalizar" layoutX="257.0" layoutY="304.0" mnemonicParsing="false" text="Finalizar venda" />
+            <Button id="btnVoltar" layoutX="14.0" layoutY="58.0" mnemonicParsing="false" text="Voltar" />
+            <Pane layoutX="-5.0" prefHeight="53.0" prefWidth="805.0" style="-fx-background-color: green;">
+               <children>
+                  <Text layoutX="267.0" layoutY="41.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Cadastrar Nova Venda">
+                     <font>
+                        <Font name="Bodoni MT Condensed" size="45.0" />
+                     </font>
+                  </Text>
+               </children>
+            </Pane>
+         </children>
+      </Pane>
+   </children>
 
 </AnchorPane>

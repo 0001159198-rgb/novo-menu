@@ -8,7 +8,7 @@
             xmlns="http://javafx.com/javafx/25"
             xmlns:fx="http://javafx.com/fxml/1">
 
-   <children>
-      <Text layoutX="353.0" layoutY="237.0" strokeType="OUTSIDE" strokeWidth="0.0" text="teste" />
-   </children>
+    <children>
+        <Text layoutX="353.0" layoutY="237.0" strokeType="OUTSIDE" strokeWidth="0.0" text="teste" />
+    </children>
 </AnchorPane>

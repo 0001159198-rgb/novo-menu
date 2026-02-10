@@ -12,17 +12,17 @@ import java.net.URL;
 public class MainController {
 
     @FXML
-    private BorderPane root;
+    private BorderPane root; // O ID no FXML deve ser "root"
 
     @FXML
     public void initialize() {
-        // Tenta carregar a home ao iniciar. Se o arquivo não existir, não travará o menu.
-        abrirHome();
+        // Carrega a home automaticamente ao abrir o sistema
+        Platform.runLater(this::abrirHome);
     }
 
     @FXML
     public void abrirHome() {
-        carregarTela("Home.fxml");
+        carregarTela("Tela_inicial.fxml");
     }
 
     @FXML
@@ -32,7 +32,7 @@ public class MainController {
 
     @FXML
     public void abrirVendas() {
-        carregarTela("Nova_venda.fxml");
+        carregarTela("Cadastrar_vendas.fxml");
     }
 
     @FXML
@@ -51,15 +51,15 @@ public class MainController {
 
     private void carregarTela(String fxml) {
         try {
-            URL resource = getClass().getResource("fxml/" + fxml);
+            // Ajuste o caminho conforme sua estrutura de pastas em resources
+            URL resource = getClass().getResource("/com/senai/sistemavendas/fxml/" + fxml);
 
             if (resource == null) {
-                System.err.println("Arquivo não encontrado: fxml/" + fxml);
-                return;
+                throw new IOException("Arquivo FXML não encontrado: " + fxml);
             }
 
             Parent view = FXMLLoader.load(resource);
-            root.setCenter(view);
+            root.setCenter(view); // Coloca a nova tela no meio do BorderPane
 
         } catch (IOException e) {
             System.err.println("Erro ao carregar a tela: " + fxml);
